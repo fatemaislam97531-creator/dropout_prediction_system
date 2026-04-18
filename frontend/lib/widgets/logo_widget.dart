@@ -83,7 +83,7 @@ class _LogoMarkPainter extends CustomPainter {
 
     // Dot at top of line (alert point)
     final dotPaint = Paint()
-      ..color = const Color(0xFF80DEEA)
+      ..color = const Color(0xFFFFAB91)
       ..style = PaintingStyle.fill;
     canvas.drawCircle(Offset(w * 0.72, h * 0.30), w * 0.08, dotPaint);
 

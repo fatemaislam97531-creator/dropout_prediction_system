@@ -2,24 +2,24 @@ import 'package:flutter/material.dart';
 
 class AppTheme {
   // Brand Colors
-  static const Color primary = Color(0xFF1565C0);       // Deep Blue
-  static const Color primaryLight = Color(0xFF1E88E5);  // Medium Blue
-  static const Color primarySurface = Color(0xFFE3F0FF); // Light Blue tint
-  static const Color accent = Color(0xFF00897B);        // Teal
-  static const Color accentLight = Color(0xFFE0F2F1);   // Teal tint
+  static const Color primary = Color(0xFF00796B);       // Soft Teal
+  static const Color primaryLight = Color(0xFF26A69A);  // Light Teal
+  static const Color primarySurface = Color(0xFFE0F7F4); // Light Teal tint
+  static const Color accent = Color(0xFFF5F0E8);        // Warm Sand/Cream
+  static const Color accentLight = Color(0xFFFAF8F4);   // Warm Sand tint
   static const Color success = Color(0xFF2E7D32);       // Green
   static const Color successLight = Color(0xFFE8F5E9);
   static const Color error = Color(0xFFD32F2F);         // Red
   static const Color errorLight = Color(0xFFFFEBEE);
   static const Color warning = Color(0xFFE65100);       // Amber/Orange
   static const Color warningLight = Color(0xFFFFF3E0);
-  static const Color neutral = Color(0xFF546E7A);       // Blue Grey
-  static const Color surface = Color(0xFFF8FAFB);
+  static const Color neutral = Color(0xFF757575);       // Medium Grey
+  static const Color surface = Color(0xFFFAFAF8);
   static const Color cardBg = Colors.white;
-  static const Color divider = Color(0xFFECEFF1);
-  static const Color textPrimary = Color(0xFF1C2B3A);
-  static const Color textSecondary = Color(0xFF546E7A);
-  static const Color textHint = Color(0xFF90A4AE);
+  static const Color divider = Color(0xFFEBEBEB);
+  static const Color textPrimary = Color(0xFF2C2C2C);
+  static const Color textSecondary = Color(0xFF757575);
+  static const Color textHint = Color(0xFF9E9E9E);
 
   static ThemeData get lightTheme {
     return ThemeData(
@@ -103,10 +103,10 @@ class AppTheme {
       ),
       cardTheme: CardThemeData(
         color: cardBg,
-        elevation: 0,
+        elevation: 1,
+        shadowColor: Colors.black.withOpacity(0.08),
         shape: RoundedRectangleBorder(
           borderRadius: BorderRadius.circular(14),
-          side: const BorderSide(color: divider, width: 1),
         ),
         clipBehavior: Clip.antiAlias,
       ),

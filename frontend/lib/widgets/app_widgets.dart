@@ -149,7 +149,13 @@ class InfoCard extends StatelessWidget {
         decoration: BoxDecoration(
           color: color ?? AppTheme.cardBg,
           borderRadius: BorderRadius.circular(14),
-          border: Border.all(color: AppTheme.divider),
+          boxShadow: [
+            BoxShadow(
+              color: Colors.black.withOpacity(0.06),
+              blurRadius: 8,
+              offset: const Offset(0, 2),
+            ),
+          ],
         ),
         child: child,
       ),
@@ -179,9 +185,15 @@ class MetricTile extends StatelessWidget {
     return Container(
       padding: const EdgeInsets.all(14),
       decoration: BoxDecoration(
-        color: color.withOpacity(0.08),
+        color: color.withOpacity(0.06),
         borderRadius: BorderRadius.circular(12),
-        border: Border.all(color: color.withOpacity(0.2)),
+        boxShadow: [
+          BoxShadow(
+            color: Colors.black.withOpacity(0.04),
+            blurRadius: 6,
+            offset: const Offset(0, 1),
+          ),
+        ],
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -266,7 +278,7 @@ class AppDrawer extends StatelessWidget {
             padding: const EdgeInsets.fromLTRB(20, 52, 20, 24),
             decoration: const BoxDecoration(
               gradient: LinearGradient(
-                colors: [AppTheme.primary, Color(0xFF1E88E5)],
+                colors: [AppTheme.primary, AppTheme.primaryLight],
                 begin: Alignment.topLeft,
                 end: Alignment.bottomRight,
               ),

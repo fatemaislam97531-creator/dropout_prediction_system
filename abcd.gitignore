@@ -1,0 +1,17 @@
+# Flutter
+earlyalert/.dart_tool/
+earlyalert/build/
+earlyalert/.flutter-plugins
+earlyalert/.flutter-plugins-dependencies
+earlyalert/.packages
+
+# Python
+backend/__pycache__/
+backend/*.pyc
+backend/venv/
+
+# VS Code
+.vscode/
+
+# Large files — dataset optional
+backend/student_dropout_dataset.csv
